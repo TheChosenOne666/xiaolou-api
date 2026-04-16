@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: dogapi-interface
+server:
+  port: 8123
+  servlet:
+    context-path: /api
+dogapi:
+  client:
+    access-key: xiaolou
+    secret-key: abcdefgh
